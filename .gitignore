@@ -1,0 +1,23 @@
+# Compiled binaries and object files
+a.out
+steganography
+test_steganography
+*.o
+*.out
+*.exe
+*.obj
+
+# Generated stego/test artifacts and extra local media
+default.bmp
+balaya.bmp
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS metadata
+.DS_Store
+Thumbs.db
